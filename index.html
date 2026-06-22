@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valeria Ríos | Sobre mí</title>
+  <meta name="description" content="Hola, soy Valeria Ríos, estudiante de diseño de 18 años. Conoce mi historia, mis metas y mis proyectos creativos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fondo decorativo animado -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <main class="page-wrapper">
+
+    <!-- ── ENCABEZADO ── -->
+    <header class="hero-card" id="encabezado">
+      <div class="avatar-wrapper">
+        <div class="avatar-ring"></div>
+        <img
+          src="valeria_profile.png"
+          alt="Foto de perfil de Valeria Ríos"
+          class="avatar"
+          id="foto-perfil"
+          loading="eager"
+        />
+        <div class="avatar-badge">✦</div>
+      </div>
+
+      <div class="hero-text">
+        <p class="hero-eyebrow">Hola, soy</p>
+        <h1 class="hero-name">Valeria Ríos</h1>
+        <p class="hero-tagline">Creando mi futuro,<br><span class="highlight">un proyecto a la vez</span></p>
+        <div class="hero-chips">
+          <span class="chip">🎨 Diseñadora</span>
+          <span class="chip">✏️ 18 años</span>
+          <span class="chip">🌟 Creativa</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ── SOBRE MÍ ── -->
+    <section class="card" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
+      <div class="card-icon">💜</div>
+      <h2 id="titulo-sobre-mi" class="card-title">Sobre mí</h2>
+      <p class="card-text">
+        Soy Valeria, una chica apasionada por el <strong>arte digital</strong> que cree en el poder de
+        la creatividad para transformar ideas en realidades. Mi gran sueño es construir mi
+        <strong>propia marca</strong> que fusione diseño, identidad y emoción — algo que realmente
+        represente quién soy y conecte con el mundo. Cada trazo, cada paleta de colores y cada
+        proyecto me acercan un paso más a esa visión. 🚀
+      </p>
+    </section>
+
+    <!-- ── MIS METAS ── -->
+    <section class="card" id="mis-metas" aria-labelledby="titulo-metas">
+      <div class="card-icon">🎯</div>
+      <h2 id="titulo-metas" class="card-title">Mis metas</h2>
+      <ul class="goals-list" role="list">
+        <li class="goal-item">
+          <span class="goal-number">01</span>
+          <div class="goal-content">
+            <span class="goal-title">Aprender a programar</span>
+            <span class="goal-desc">Convertir mis diseños en experiencias digitales reales.</span>
+          </div>
+          <span class="goal-icon">💻</span>
+        </li>
+        <li class="goal-item">
+          <span class="goal-number">02</span>
+          <div class="goal-content">
+            <span class="goal-title">Lanzar mi portafolio</span>
+            <span class="goal-desc">Mostrarle al mundo todo lo que puedo crear.</span>
+          </div>
+          <span class="goal-icon">🌐</span>
+        </li>
+        <li class="goal-item">
+          <span class="goal-number">03</span>
+          <div class="goal-content">
+            <span class="goal-title">Estudiar en el extranjero</span>
+            <span class="goal-desc">Absorber culturas, perspectivas y nuevas inspiraciones.</span>
+          </div>
+          <span class="goal-icon">✈️</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ── REDES ── -->
+    <section class="card card-contact" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="card-icon">💌</div>
+      <h2 id="titulo-contacto" class="card-title">Encuéntrame aquí</h2>
+      <div class="contact-links">
+        <a
+          href="https://instagram.com/valeria.disena"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-btn instagram"
+          id="link-instagram"
+          aria-label="Ir al Instagram de Valeria"
+        >
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+          @valeria.disena
+        </a>
+
+        <a
+          href="mailto:valeria@correo.com"
+          class="contact-btn email"
+          id="link-email"
+          aria-label="Enviar correo a Valeria"
+        >
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          valeria@correo.com
+        </a>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="page-footer">
+      <p>Hecho con <span class="heart">💜</span> por Valeria Ríos · 2026</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
